@@ -31,9 +31,7 @@ print("Predictions:", predictions)
 
   // Simple Python code interpreter simulation
   const simulatePythonExecution = (code) => {
-    let output = '';
-    const lines = code.split('\n');
-    
+    let output = '';    
     // Simulate numpy operations
     if (code.includes('np.array') && code.includes('LinearRegression')) {
       output += 'Coefficients: [0.6]\n';

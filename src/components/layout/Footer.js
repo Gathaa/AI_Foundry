@@ -1,6 +1,5 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
-import { Github, Linkedin } from 'lucide-react';
+  import { Github, Linkedin } from 'lucide-react';
 
 const Footer = () => {
   return (
