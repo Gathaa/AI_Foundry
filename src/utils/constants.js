@@ -1,0 +1,92 @@
+export const MODULES = [
+  {
+    id: 'intro',
+    title: 'Introduction to Machine Learning',
+    description: 'Learn what ML is, how it works, and see real examples from Netflix, Amazon, and healthcare',
+    icon: '🧠',
+    duration: '30 min',
+    lessons: 3,
+    scenario: 'Understanding how computers learn from data, just like teaching a child to recognize cats',
+  },
+  {
+    id: 'preprocessing',
+    title: 'Data Preprocessing & Visualization',
+    description: 'Handle missing data, scale features, and visualize patterns. Real examples: customer surveys, house prices',
+    icon: '📊',
+    duration: '45 min',
+    lessons: 3,
+    scenario: 'Cleaning messy real-world data: missing customer ages, prices in different currencies, inconsistent formats',
+  },
+  {
+    id: 'supervised',
+    title: 'Supervised Learning',
+    description: 'Predict house prices, classify spam emails, make decisions with decision trees. Real-world case studies',
+    icon: '🎯',
+    duration: '60 min',
+    lessons: 4,
+    scenario: 'Real estate company predicting house prices from size, bedrooms, location. Email spam detection',
+  },
+  {
+    id: 'unsupervised',
+    title: 'Unsupervised Learning',
+    description: 'Discover hidden customer segments, compress images, find patterns without labels',
+    icon: '🔍',
+    duration: '50 min',
+    lessons: 3,
+    scenario: 'E-commerce company grouping customers by shopping behavior. Spotify reducing song features',
+  },
+  {
+    id: 'evaluation',
+    title: 'Model Evaluation & Metrics',
+    description: 'Measure model performance correctly. Why 95% accuracy can be terrible for medical diagnosis',
+    icon: '📈',
+    duration: '40 min',
+    lessons: 3,
+    scenario: 'Medical diagnosis model: missing 5% of cancer cases is catastrophic. Choosing the right metrics',
+  },
+  {
+    id: 'neural',
+    title: 'Neural Networks Basics',
+    description: 'How neural networks recognize faces, understand speech, and power ChatGPT. Real applications',
+    icon: '🕸️',
+    duration: '55 min',
+    lessons: 3,
+    scenario: 'Google Photos recognizing faces. Self-driving cars detecting pedestrians. How deep learning works',
+  },
+  {
+    id: 'applications',
+    title: 'Real-World Applications',
+    description: 'ML in healthcare (cancer detection), finance (fraud), e-commerce (recommendations), NLP (ChatGPT)',
+    icon: '🚀',
+    duration: '35 min',
+    lessons: 4,
+    scenario: 'Netflix saving $1B/year with recommendations. Amazon driving 35% of sales. Real industry impact',
+  },
+];
+
+export const QUIZ_QUESTIONS = {
+  intro: [
+    {
+      id: 1,
+      question: 'What is the main goal of machine learning?',
+      options: [
+        'To write better code',
+        'To enable computers to learn from data without explicit programming',
+        'To replace human intelligence',
+        'To automate all tasks',
+      ],
+      correct: 1,
+    },
+    {
+      id: 2,
+      question: 'Which type of learning uses labeled data?',
+      options: [
+        'Unsupervised Learning',
+        'Supervised Learning',
+        'Reinforcement Learning',
+        'Deep Learning',
+      ],
+      correct: 1,
+    },
+  ],
+};
